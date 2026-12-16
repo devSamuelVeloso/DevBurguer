@@ -3,6 +3,8 @@ import styled from 'styled-components';
 export const Container = styled.div`
   .carousel-item {
     padding-right: 40px;
+    cursor: grab;
+    padding-left: 40px;
   }
 `;
 
@@ -11,12 +13,12 @@ export const ContainerItems = styled.div`
   background-position: center;
   background-size: cover;
   border-radius: 10px;
-
   display: flex;
   align-items: center;
   padding: 20px 10px;
   width: 100%;
   height: 200px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 
   p {
     color: #f4f4f4;
@@ -36,7 +38,7 @@ export const Title = styled.h2`
   padding-bottom: 12px;
   position: relative;
   text-align: center;
-  margin-bottom: 35px;
+  margin-bottom: 25px;
   margin-top: 15px;
 
   &::after {
@@ -45,7 +47,7 @@ export const Title = styled.h2`
     width: 56px;
     height: 4px;
     background-color: #9758a6;
-    bottom: 0;
+    bottom: 13px;
     left: calc(50% - 28px);
   }
 `;

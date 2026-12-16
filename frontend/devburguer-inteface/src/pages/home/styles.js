@@ -4,22 +4,44 @@ import Background from '../../assets/background2-login.png';
 
 export const Container = styled.section`
   background:
-    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
     url('${Background}');
   background-size: cover;
   background-position: center;
-  height: 500px;
+  min-height: 500px;
+
+  footer {
+    width: 100%;
+    padding: 24px 16px;
+    margin-top: 20px;
+    background-color: #171717;
+    border-top: 2px solid #9855a5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer h3 {
+    color: #bdbdbd;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-align: center;
+    margin: 0;
+}
 `;
 
-export const Content = styled.div``;
+export const Content = styled.div`
+  padding-bottom: 50px;
+`;
 
 export const Banner = styled.div`
   background:
     linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
     url('${BannerHome}');
   background-size: cover;
-  background-position: center bottom;
-  height: 480px;
+  background-position: center;
+  min-height: 500px;
   width: 100vw;
 
   h1 {

@@ -40,7 +40,7 @@ function CategoriesCarousel() {
 
   return (
     <Container>
-      <Title>Categorias</Title>
+      <Title>CATEGORIAS</Title>
       <Carousel responsive={responsive}
         infinite={true}
         arrows={true}
